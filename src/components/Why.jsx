@@ -33,7 +33,7 @@ function Why() {
         <Reveal>
           <SectionIntro
             eyebrow="Why FruitOra"
-            title="Built to feel trustworthy at first glance."
+            title={<>Built to feel <span className="text-[var(--color-coral)]">trustworthy</span> at first glance.</>}
             copy="Clear ingredients, daily freshness, and a local rhythm make the page feel more like a visit than a pitch."
           />
         </Reveal>

@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import RiveAccent from './RiveAccent'
 import useMotionAccess from '../hooks/useMotionAccess'
-import { lummiImages } from '../content/siteData'
+import { directionsUrl, lummiImages } from '../content/siteData'
 
 const ease = [0.25, 0.1, 0.25, 1]
 
@@ -20,20 +20,14 @@ function Hero() {
         <a href="#top" className="font-display text-2xl font-semibold tracking-[0.02em] text-[var(--color-text)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-text)]">
           FruitOra
         </a>
-        <div className="flex items-center gap-3">
-          <a
-            href="#location"
-            className="inline-flex min-h-11 items-center rounded-full border border-[rgba(26,26,26,0.12)] bg-white/70 px-5 font-body text-sm font-medium text-[var(--color-text)] transition-colors duration-300 ease-out hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-text)]"
-          >
-            Visit Store
-          </a>
-          <a
-            href="#menu"
-            className="inline-flex min-h-11 items-center rounded-full bg-[var(--color-text)] px-5 font-body text-sm font-medium text-[var(--color-off-white)] transition-colors duration-300 ease-out hover:bg-black focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-text)]"
-          >
-            Explore Menu
-          </a>
-        </div>
+        <a
+          href={directionsUrl}
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex min-h-11 items-center rounded-full bg-[var(--color-text)] px-5 font-body text-sm font-medium text-[var(--color-off-white)] transition-colors duration-300 ease-out hover:bg-black focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-text)]"
+        >
+          Get Directions
+        </a>
       </nav>
 
       <section className="mx-auto grid min-h-[calc(100svh-88px)] w-full max-w-6xl items-center gap-14 px-5 pb-18 pt-8 md:px-8 lg:grid-cols-[0.98fr_1.02fr] lg:px-10 lg:pb-24 lg:pt-10">
@@ -41,38 +35,18 @@ function Hero() {
           initial={canAnimate ? { opacity: 0, y: 32 } : false}
           animate={canAnimate ? { opacity: 1, y: 0 } : false}
           transition={{ duration: 0.6, ease }}
-          className="max-w-[36rem]"
+          className="order-2 max-w-[36rem] lg:order-1"
         >
           <p className="font-body text-sm font-medium uppercase tracking-[0.24em] text-[var(--color-secondary-text)]">
             Dilsukhnagar fresh juice bar
           </p>
           <h1 className="mt-5 max-w-[9ch] font-display text-5xl font-semibold leading-[0.92] text-[var(--color-text)] md:text-7xl">
-            Fresh. Pure. Daily.
+            <span className="text-[var(--color-coral)]">Fresh.</span> Pure. <span className="text-[var(--color-coral)]">Daily.</span>
           </h1>
           <p className="mt-6 max-w-xl font-body text-lg leading-8 text-[var(--color-secondary-text)] md:text-xl">
             Cold-pressed juices made fresh, right where you are.
           </p>
-          <div className="mt-8 grid max-w-xl gap-4 sm:grid-cols-3">
-            <div className="rounded-[24px] border border-[rgba(26,26,26,0.08)] bg-white/80 px-5 py-4 backdrop-blur-sm">
-              <p className="font-body text-sm font-medium uppercase tracking-[0.18em] text-[var(--color-secondary-text)]">
-                Fresh
-              </p>
-              <p className="mt-2 font-body text-base text-[var(--color-text)]">Pressed daily</p>
-            </div>
-            <div className="rounded-[24px] border border-[rgba(26,26,26,0.08)] bg-white/80 px-5 py-4 backdrop-blur-sm">
-              <p className="font-body text-sm font-medium uppercase tracking-[0.18em] text-[var(--color-secondary-text)]">
-                Clean
-              </p>
-              <p className="mt-2 font-body text-base text-[var(--color-text)]">No added sugar</p>
-            </div>
-            <div className="rounded-[24px] border border-[rgba(26,26,26,0.08)] bg-white/80 px-5 py-4 backdrop-blur-sm">
-              <p className="font-body text-sm font-medium uppercase tracking-[0.18em] text-[var(--color-secondary-text)]">
-                Local
-              </p>
-              <p className="mt-2 font-body text-base text-[var(--color-text)]">Walk-in friendly</p>
-            </div>
-          </div>
-          <div className="mt-8 flex flex-wrap gap-4">
+          <div className="mt-10 flex flex-wrap gap-4">
             <a
               href="#location"
               className="inline-flex min-h-12 items-center rounded-full bg-[var(--color-text)] px-6 font-body text-base font-medium text-[var(--color-off-white)] transition-transform duration-300 ease-out hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-text)]"
@@ -86,9 +60,35 @@ function Hero() {
               Explore Menu
             </a>
           </div>
+          <div className="mt-8 grid max-w-lg gap-3 sm:grid-cols-3">
+            <div className="rounded-[20px] border border-[rgba(255,107,90,0.16)] bg-white/88 px-4 py-3 shadow-[0_8px_22px_rgba(255,107,90,0.06)] backdrop-blur-sm">
+              <p className="font-body text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-text)]">
+                Fresh
+              </p>
+              <p className="mt-1 font-body text-sm leading-6 text-[var(--color-secondary-text)]">
+                Pressed daily
+              </p>
+            </div>
+            <div className="rounded-[20px] border border-[rgba(255,107,90,0.16)] bg-white/88 px-4 py-3 shadow-[0_8px_22px_rgba(255,107,90,0.06)] backdrop-blur-sm">
+              <p className="font-body text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-text)]">
+                Clean
+              </p>
+              <p className="mt-1 font-body text-sm leading-6 text-[var(--color-secondary-text)]">
+                No added sugar
+              </p>
+            </div>
+            <div className="rounded-[20px] border border-[rgba(255,107,90,0.16)] bg-white/88 px-4 py-3 shadow-[0_8px_22px_rgba(255,107,90,0.06)] backdrop-blur-sm">
+              <p className="font-body text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-text)]">
+                Local
+              </p>
+              <p className="mt-1 font-body text-sm leading-6 text-[var(--color-secondary-text)]">
+                Walk-in friendly
+              </p>
+            </div>
+          </div>
         </MotionDiv>
 
-        <div className="relative min-h-[460px] md:min-h-[620px]">
+        <div className="relative order-1 min-h-[360px] md:min-h-[460px] lg:order-2 lg:min-h-[620px]">
           <div className="absolute inset-0 rounded-[40px] bg-[rgba(255,255,255,0.48)]" aria-hidden="true" />
           <RiveAccent className="absolute right-6 top-6 h-18 w-18 opacity-60" />
           <MotionDiv

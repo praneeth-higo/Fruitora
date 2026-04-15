@@ -31,7 +31,7 @@ function Experience() {
                 Experience
               </p>
               <h2 className="mt-4 font-display text-4xl font-semibold leading-tight text-white md:text-6xl">
-                Not just juice. It&apos;s a daily ritual.
+                Not just juice. It&apos;s a <span className="text-[var(--color-orange)]">daily ritual.</span>
               </h2>
               <p className="mt-5 max-w-lg font-body text-lg leading-8 text-white/84">
                 The page slows everything down on purpose: less noise, more breath, and a feeling that fits an everyday stop for something fresh.

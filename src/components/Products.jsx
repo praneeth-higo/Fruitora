@@ -10,13 +10,23 @@ function Products() {
   return (
     <section id="menu" className="bg-[var(--color-beige)] py-20 md:py-28">
       <div className="mx-auto w-full max-w-6xl px-5 md:px-8 lg:px-10">
-        <Reveal>
-          <SectionIntro
-            eyebrow="Product Highlight"
-            title="Three fresh pours. Nothing crowded."
-            copy="A short menu keeps the experience easy: one clean choice for your day, with cold-pressed fruit and no added noise."
-          />
-        </Reveal>
+        <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <Reveal className="max-w-2xl">
+            <SectionIntro
+              eyebrow="Product Highlight"
+              title={<>Three <span className="text-[var(--color-coral)]">fresh pours.</span> Nothing crowded.</>}
+              copy="A short menu keeps the experience easy: one clean choice for your day, with cold-pressed fruit and no added noise."
+            />
+          </Reveal>
+          <Reveal delay={0.05}>
+            <button
+              type="button"
+              className="inline-flex min-h-11 items-center justify-center rounded-full border border-[rgba(26,26,26,0.1)] bg-white/70 px-5 font-body text-sm font-medium text-[var(--color-text)] transition-colors duration-300 ease-out hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-text)]"
+            >
+              View all
+            </button>
+          </Reveal>
+        </div>
 
         <div className="mt-12 grid gap-6 lg:grid-cols-3">
           {products.map((product, index) => (

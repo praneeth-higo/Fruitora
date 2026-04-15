@@ -4,6 +4,9 @@ const berrySwap = new URL('../../images/berry swap.png', import.meta.url).href
 const heroOne = new URL('../../images/hero 1.png', import.meta.url).href
 const locationVisit = new URL('../../images/location and visit.png', import.meta.url).href
 
+export const directionsUrl =
+  'https://www.google.com/maps/search/?api=1&query=Dilsukhnagar%2C+beside+Vijaya+Diagnostic+Centre'
+
 export const lummiImages = {
   heroBottle: {
     src: 'https://assets.lummi.ai/assets/Qme9R28LvWBPmapMcsgC5U2FEcft5r2ZT1t13NTX1YQiwC?auto=format&w=1600',

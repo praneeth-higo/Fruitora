@@ -21,7 +21,7 @@ function Story() {
         <Reveal>
           <SectionIntro
             eyebrow="Brand Story"
-            title="We started FruitOra with one idea — real juice should feel real."
+            title={<>We started FruitOra with one idea — <span className="text-[var(--color-coral)]">real juice</span> should feel real.</>}
             copy="Fresh juice. Nothing else. The experience is simple on purpose: honest ingredients, made fresh daily, and served in a way that feels easy to come back to."
           />
           <div className="mt-8 grid gap-4 sm:grid-cols-2">

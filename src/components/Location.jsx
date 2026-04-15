@@ -1,9 +1,6 @@
 import Reveal from './Reveal'
 import SectionIntro from './SectionIntro'
-import { lummiImages } from '../content/siteData'
-
-const directionsUrl =
-  'https://www.google.com/maps/search/?api=1&query=Dilsukhnagar%2C+beside+Vijaya+Diagnostic+Centre'
+import { directionsUrl, lummiImages } from '../content/siteData'
 
 function Location() {
   return (
@@ -12,7 +9,7 @@ function Location() {
         <Reveal>
           <SectionIntro
             eyebrow="Location & Visit"
-            title="Find FruitOra in Dilsukhnagar."
+            title={<>Find <span className="text-[var(--color-coral)]">FruitOra</span> in Dilsukhnagar.</>}
             copy="Beside Vijaya Diagnostic Centre, made for quick walk-ins, easy discovery, and a fresh stop in the middle of the day."
           />
           <div className="mt-8">
@@ -29,11 +26,11 @@ function Location() {
 
         <Reveal delay={0.1}>
           <div className="overflow-hidden rounded-[36px] bg-[var(--color-beige)] p-3 md:p-4">
-            <div className="flex aspect-square items-center justify-center rounded-[28px] bg-[var(--color-off-white)] p-4">
+            <div className="flex aspect-square items-center justify-center rounded-[28px] bg-[var(--color-off-white)] p-5 md:p-7">
               <img
                 src={lummiImages.locationVisit.src}
                 alt={lummiImages.locationVisit.alt}
-                className="h-full w-full rounded-[24px] object-contain"
+                className="h-[82%] w-[82%] rounded-[24px] object-contain"
               />
             </div>
             <div className="rounded-[28px] bg-[var(--color-off-white)] p-6 mt-4">
