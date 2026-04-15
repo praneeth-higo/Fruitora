@@ -15,13 +15,9 @@ A modern, responsive landing page for a juice brand built using React and Vite.
 * Vite
 * CSS
 
-## 📸 Preview
-
-(Add screenshots here)
-
 ## 🌐 Live Demo
 
-(Add your Vercel link here)
+https://fruitora-ten.vercel.app/
 
 ## 📦 Installation
 
